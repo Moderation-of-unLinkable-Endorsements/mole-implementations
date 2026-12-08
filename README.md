@@ -6,11 +6,7 @@ Moderator deployments that can be used for implementation and interoperability
 work.
 
 It supports the MOLE IETF drafts in
-[Moderation-of-unLinkable-Endorsements/internet-drafts](https://github.com/Moderation-of-unLinkable-Endorsements/internet-drafts)
-and follows the approach used to track implementations for
-[HPKE](https://github.com/cfrg/draft-irtf-cfrg-hpke) and
-[MLS](https://github.com/mlswg/mls-implementations).
-
+[Moderation-of-unLinkable-Endorsements/internet-drafts](https://github.com/Moderation-of-unLinkable-Endorsements/internet-drafts).
 ## Contents
 
 - [Implementations](implementations.md): public Client, Anchor, Moderator, and
