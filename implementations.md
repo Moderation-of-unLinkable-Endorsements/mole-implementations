@@ -1,0 +1,31 @@
+# Public MOLE implementations
+
+This page lists public implementations of MOLE. An entry should point to source
+code or public documentation and should implement at least one MOLE role or
+protocol. Entries are kept in alphabetical order by implementation name.
+
+To add or update an entry, follow [CONTRIBUTING.md](CONTRIBUTING.md).
+
+| Implementation | Language | Roles | Protocols | Draft version | Status | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| _None listed yet_ | | | | | | |
+
+## Column guide
+
+- **Implementation**: Name of the implementation, linked to its public source
+  repository or documentation.
+- **Language**: Primary implementation language or platform.
+- **Roles**: One or more of `Client`, `Anchor`, `Moderator`, or `Library`.
+- **Protocols**: One or more of `EC-IHAT`, `EC-ACT`, `VOLE-IHAT`, `VOLE-ACT`,
+  `Longfellow`, `Privacy Pass`, or `HTTP transport`.
+- **Draft version**: The draft version implemented, for example
+  `draft-name-00` or `-latest`.
+- **Status**: One of `Experimental`, `Interop`, or `Production`.
+- **Notes**: Short, neutral details such as license, maturity, or a link to
+  interoperability results.
+
+## Historical or out-of-date implementations
+
+Implementations that target earlier drafts or are no longer maintained may be
+moved here rather than removed. Include the draft or protocol generation they
+target so that readers can judge their relevance.
