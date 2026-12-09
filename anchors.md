@@ -14,7 +14,16 @@ entry, follow [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Listed Anchors
 
-_None listed yet._
+### World IdP
+
+- **Operator:** Tools for Humanity
+- **Configuration URL:** https://auth.world.org/api/v1/mole/anchor-configuration
+- **Draft version:** draft-jms-mole-protocols-01, draft-jms-mole-http-transport-01
+- **Backing implementation:** Not public
+- **Endorsement types:** EC-IHAT (`P256-SHA256`), issuance epoch `2026-12`. The epoch changes each UTC month.
+- **How to obtain endorsements:** Account required. The grant endpoint accepts a World IdP browser session or an OAuth access token with the `world-id:mole` scope, and its protected resource metadata names the authorization server. Each account has a daily budget. See https://auth.world.org/docs/guides/mole.
+- **Notes / contact:** Production deployment. Contact auth@toolsforhumanity.com.
+- **Last verified:** 2026-12
 
 ## Entry format
 
