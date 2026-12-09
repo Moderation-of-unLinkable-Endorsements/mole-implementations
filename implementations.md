@@ -8,7 +8,7 @@ To add or update an entry, follow [CONTRIBUTING.md](CONTRIBUTING.md).
 
 | Implementation | Language | Roles | Protocols | Draft version | Status | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| _None listed yet_ | | | | | | |
+| [mole-plugin](https://github.com/aurel-fr/mole-plugin) | Rust | Client | EC-IHAT, EC-ACT, HTTP transport | draft-jms-mole-protocols-01, draft-jms-mole-http-transport-01 | Experimental | Stdio MCP server that gets endorsements from World IdP. Built on [mole-p256-rs](https://github.com/Moderation-of-unLinkable-Endorsements/mole-p256-rs). MIT OR Apache-2.0. |
 
 ## Column guide
 
