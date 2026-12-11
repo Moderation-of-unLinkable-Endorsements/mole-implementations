@@ -1,0 +1,43 @@
+{
+  "moderators": [
+    {
+      "issue_url": "https://moderator1.example/issue",
+      "present_url": "https://moderator1.example/present",
+      "finalize_url": "https://moderator1.example/finalize",
+      "credential_keys": [
+        {
+          "credential_type": 1,
+          "ciphersuite": "P256-SHA256",
+          "public_key": "A2sX0fLhLEJH-Lzm5WOkQPJ3A32BLeszoPShOUXYmMKW",
+          "credential_context": "bW9kZXJhdG9yMS10ZXN0LXYy",
+          "balance_width": 16,
+          "issuance": true
+        },
+        {
+          "credential_type": 1,
+          "ciphersuite": "P256-SHA256",
+          "public_key": "A3zyexiNA09-ilI4AwS1GsPAiWnid_IbNaYLSPxHZpl4",
+          "credential_context": "bW9kZXJhdG9yMS10ZXN0LXYx",
+          "balance_width": 16,
+          "issuance": false
+        }
+      ]
+    },
+    {
+      "issue_url": "https://moderator2.example/issue",
+      "present_url": "https://moderator2.example/present",
+      "finalize_url": "https://moderator2.example/finalize",
+      "credential_keys": [
+        {
+          "credential_type": 1,
+          "ciphersuite": "P256-SHA256",
+          "public_key": "Al7L5NGmMwpEyPfvlR1L8WXmxrch762phftBZhvG5_1s",
+          "credential_context": "bW9kZXJhdG9yMi10ZXN0LXYx",
+          "balance_width": 16,
+          "issuance": true
+        }
+      ]
+    }
+  ],
+  "anchors": []
+}
