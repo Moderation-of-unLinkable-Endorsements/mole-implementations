@@ -8,7 +8,7 @@ To add or update an entry, follow [CONTRIBUTING.md](CONTRIBUTING.md).
 
 | Implementation | Language | Roles | Protocols | Draft version | Status | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| _None listed yet_ | | | | | | |
+| [guac](https://github.com/cloudflareresearch/guac) | Rust | Client, Anchor, Moderator, Library | EC-IHAT, EC-ACT, HTTP transport | -latest | Experimental | Apache-2.0. Includes CLI and browser Wasm bindings. |
 
 ## Column guide
 
