@@ -9,14 +9,12 @@
         {
           "alg": -1297042502,
           "key_thumbprint": "u18berUVbMqsUz2COy4xA0h3OsWCTkBl7I_xb2zAy-Q",
-          "key_url": "https://moderator1.example/keys/u18berUVbMqsUz2COy4xA0h3OsWCTkBl7I_xb2zAy-Q",
-          "issuance": true
+          "key_url": "https://moderator1.example/keys/u18berUVbMqsUz2COy4xA0h3OsWCTkBl7I_xb2zAy-Q"
         },
         {
           "alg": -1297042502,
           "key_thumbprint": "6qCYqZtL-ku1B0EBBEdyPlQS4iFqMLeiPxmdXI5Iz2U",
-          "key_url": "https://moderator1.example/keys/6qCYqZtL-ku1B0EBBEdyPlQS4iFqMLeiPxmdXI5Iz2U",
-          "issuance": false
+          "key_url": "https://moderator1.example/keys/6qCYqZtL-ku1B0EBBEdyPlQS4iFqMLeiPxmdXI5Iz2U"
         }
       ]
     },
@@ -29,8 +27,7 @@
         {
           "alg": -1297042502,
           "key_thumbprint": "iPNMqHADlaXQlvs_5K1iPzWPpB1o6GO75EhWBaR9wew",
-          "key_url": "https://moderator2.example/keys/iPNMqHADlaXQlvs_5K1iPzWPpB1o6GO75EhWBaR9wew",
-          "issuance": true
+          "key_url": "https://moderator2.example/keys/iPNMqHADlaXQlvs_5K1iPzWPpB1o6GO75EhWBaR9wew"
         }
       ]
     }
