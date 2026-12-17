@@ -1,40 +1,42 @@
 {
   "moderators": [
     {
+      "moderator_url": "https://moderator1.example/mole-moderator-configuration",
       "issue_url": "https://moderator1.example/issue",
       "present_url": "https://moderator1.example/present",
       "finalize_url": "https://moderator1.example/finalize",
       "credential_keys": [
         {
-          "credential_type": 1,
-          "ciphersuite": "P256-SHA256",
-          "public_key": "A2sX0fLhLEJH-Lzm5WOkQPJ3A32BLeszoPShOUXYmMKW",
-          "credential_context": "bW9kZXJhdG9yMS10ZXN0LXYy",
-          "balance_width": 16,
-          "issuance": true
+          "alg": -1297042502,
+          "key_thumbprint": "u18berUVbMqsUz2COy4xA0h3OsWCTkBl7I_xb2zAy-Q",
+          "key_url": "https://moderator1.example/keys/u18berUVbMqsUz2COy4xA0h3OsWCTkBl7I_xb2zAy-Q",
+          "credential_context": "bW9kMS10ZXN0LTIwMjZ2Mg",
+          "issuance": true,
+          "initial_balance": 100
         },
         {
-          "credential_type": 1,
-          "ciphersuite": "P256-SHA256",
-          "public_key": "A3zyexiNA09-ilI4AwS1GsPAiWnid_IbNaYLSPxHZpl4",
-          "credential_context": "bW9kZXJhdG9yMS10ZXN0LXYx",
-          "balance_width": 16,
-          "issuance": false
+          "alg": -1297042502,
+          "key_thumbprint": "6qCYqZtL-ku1B0EBBEdyPlQS4iFqMLeiPxmdXI5Iz2U",
+          "key_url": "https://moderator1.example/keys/6qCYqZtL-ku1B0EBBEdyPlQS4iFqMLeiPxmdXI5Iz2U",
+          "credential_context": "bW9kMS10ZXN0LTIwMjZ2MQ",
+          "issuance": false,
+          "initial_balance": 100
         }
       ]
     },
     {
+      "moderator_url": "https://moderator2.example/mole-moderator-configuration",
       "issue_url": "https://moderator2.example/issue",
       "present_url": "https://moderator2.example/present",
       "finalize_url": "https://moderator2.example/finalize",
       "credential_keys": [
         {
-          "credential_type": 1,
-          "ciphersuite": "P256-SHA256",
-          "public_key": "Al7L5NGmMwpEyPfvlR1L8WXmxrch762phftBZhvG5_1s",
-          "credential_context": "bW9kZXJhdG9yMi10ZXN0LXYx",
-          "balance_width": 16,
-          "issuance": true
+          "alg": -1297042502,
+          "key_thumbprint": "iPNMqHADlaXQlvs_5K1iPzWPpB1o6GO75EhWBaR9wew",
+          "key_url": "https://moderator2.example/keys/iPNMqHADlaXQlvs_5K1iPzWPpB1o6GO75EhWBaR9wew",
+          "credential_context": "bW9kMi10ZXN0LTIwMjZ2MQ",
+          "issuance": true,
+          "initial_balance": 100
         }
       ]
     }
