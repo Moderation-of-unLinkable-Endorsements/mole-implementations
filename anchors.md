@@ -14,6 +14,19 @@ entry, follow [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Listed Anchors
 
+### Shop
+
+- **Operator:** Shopify
+- **Configuration URL:** TBD
+- **Draft version:** TBD
+- **Backing implementation:** TBD
+- **Endorsement types:** TBD
+- **How to obtain endorsements:** Eligibility criteria and issuance policy TBD.
+- **Notes / contact:** Shopify is committed to prototyping Shop as a MOLE
+  Anchor for the upcoming pilot. The deployment is not yet available for
+  interoperability testing.
+- **Last verified:** 2026-12-18
+
 ### World IdP
 
 - **Operator:** Tools for Humanity
