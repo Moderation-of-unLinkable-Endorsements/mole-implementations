@@ -14,7 +14,17 @@ entry, follow [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Listed Moderators
 
-_None listed yet._
+### Cloudflare Research
+
+- **Operator:** Cloudflare Research
+- **Configuration URL:** https://mole-moderator.research.cloudflare.com/.well-known/mole-moderator-configuration
+- **Draft version:** draft-authors-mole-vole-ihat-latest, draft-authors-mole-vole-act-latest, draft-jms-mole-protocols-latest, draft-jms-mole-http-transport-latest
+- **Backing implementation:** [guac](https://github.com/cloudflareresearch/guac)
+- **Endorsements accepted:** VOLE-IHAT (`0x7014`, `FAEST-EM-128F-UOV-IP`), Anchor Set size 3, accepting today's and yesterday's UTC issuance epochs (presentation limit 2).
+- **Credential types:** VOLE-ACT (`0x7015`, `FAEST-EM-128F-UOV-IP`), initial balance 24 credits, weekly key rotation (30-day validity).
+- **How to connect / deployment notes:** Interactive demo shop and browser client at https://mole.research.cloudflare.com (search spends 1 credit; checkout refunds 20 credits); public test counter at https://mole-moderator.research.cloudflare.com/counter (costs 2 credits, refunds 1).
+- **Notes / contact:** Experimental demo deployment. Contact ask-research@cloudflare.com or `#mole-interop` on IETF Slack.
+- **Last verified:** 2026-12
 
 ## Entry format
 
