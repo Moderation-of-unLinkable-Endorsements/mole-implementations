@@ -14,7 +14,20 @@ entry, follow [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Listed Moderators
 
-_None listed yet._
+### Shopify
+
+- **Operator:** Shopify
+- **Configuration URL:** TBD
+- **Draft version:** TBD
+- **Backing implementation:** TBD
+- **Endorsements accepted:** TBD
+- **Credential types:** TBD
+- **How to connect / deployment notes:** Intended for Shopify merchant
+  storefronts. Integration details TBD.
+- **Notes / contact:** Shopify is committed to prototyping a MOLE Moderator
+  for the upcoming pilot. The deployment is not yet available for
+  interoperability testing.
+- **Last verified:** 2026-12-18
 
 ## Entry format
 
