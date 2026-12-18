@@ -14,6 +14,28 @@ entry, follow [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Listed Anchors
 
+### Cloudflare Research (No-check)
+
+- **Operator:** Cloudflare Research
+- **Configuration URL:** https://mole-anchor-nocheck.research.cloudflare.com/.well-known/private-token-issuer-directory
+- **Draft version:** draft-authors-mole-vole-ihat-latest, draft-jms-mole-protocols-latest, draft-jms-mole-http-transport-latest
+- **Backing implementation:** [guac](https://github.com/cloudflareresearch/guac)
+- **Endorsement types:** VOLE-IHAT (`0x7014`, `FAEST-EM-128F-UOV-IP`), daily UTC issuance epoch (`mole-anchor-v1-<YYYY-MM-DD>T00:00Z`).
+- **How to obtain endorsements:** Open grant endpoint with no eligibility check (rate-limited to 10 grants per minute per IP or `/64` IPv6 prefix). Intended for testing and automated clients. See https://mole.research.cloudflare.com.
+- **Notes / contact:** Experimental demo deployment. Contact ask-research@cloudflare.com or `#mole-interop` on IETF Slack.
+- **Last verified:** 2026-12
+
+### Cloudflare Research (Turnstile)
+
+- **Operator:** Cloudflare Research
+- **Configuration URL:** https://mole-anchor-turnstile.research.cloudflare.com/.well-known/private-token-issuer-directory
+- **Draft version:** draft-authors-mole-vole-ihat-latest, draft-jms-mole-protocols-latest, draft-jms-mole-http-transport-latest
+- **Backing implementation:** [guac](https://github.com/cloudflareresearch/guac)
+- **Endorsement types:** VOLE-IHAT (`0x7014`, `FAEST-EM-128F-UOV-IP`), daily UTC issuance epoch (`mole-anchor-v1-<YYYY-MM-DD>T00:00Z`).
+- **How to obtain endorsements:** CAPTCHA-gated via Cloudflare Turnstile (`Cf-Turnstile-Response` header, or the advertised `authorization-uri` for native/CLI clients). See https://mole.research.cloudflare.com.
+- **Notes / contact:** Experimental demo deployment. Contact ask-research@cloudflare.com or `#mole-interop` on IETF Slack.
+- **Last verified:** 2026-12
+
 ### World IdP
 
 - **Operator:** Tools for Humanity
