@@ -1,0 +1,36 @@
+{
+  "moderators": [
+    {
+      "moderator_url": "https://moderator1.example/mole-moderator-configuration",
+      "issue_url": "https://moderator1.example/issue",
+      "present_url": "https://moderator1.example/present",
+      "finalize_url": "https://moderator1.example/finalize",
+      "credential_keys": [
+        {
+          "alg": -1297042502,
+          "key_thumbprint": "u18berUVbMqsUz2COy4xA0h3OsWCTkBl7I_xb2zAy-Q",
+          "key_url": "https://moderator1.example/keys/u18berUVbMqsUz2COy4xA0h3OsWCTkBl7I_xb2zAy-Q"
+        },
+        {
+          "alg": -1297042502,
+          "key_thumbprint": "6qCYqZtL-ku1B0EBBEdyPlQS4iFqMLeiPxmdXI5Iz2U",
+          "key_url": "https://moderator1.example/keys/6qCYqZtL-ku1B0EBBEdyPlQS4iFqMLeiPxmdXI5Iz2U"
+        }
+      ]
+    },
+    {
+      "moderator_url": "https://moderator2.example/mole-moderator-configuration",
+      "issue_url": "https://moderator2.example/issue",
+      "present_url": "https://moderator2.example/present",
+      "finalize_url": "https://moderator2.example/finalize",
+      "credential_keys": [
+        {
+          "alg": -1297042502,
+          "key_thumbprint": "iPNMqHADlaXQlvs_5K1iPzWPpB1o6GO75EhWBaR9wew",
+          "key_url": "https://moderator2.example/keys/iPNMqHADlaXQlvs_5K1iPzWPpB1o6GO75EhWBaR9wew"
+        }
+      ]
+    }
+  ],
+  "anchors": []
+}
